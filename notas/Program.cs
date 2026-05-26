@@ -13,6 +13,7 @@ namespace NotasExamen
             double NotaMax=-1;
             double NotaMin=21;
             double Promedio=0;
+            int aprobados=0;
 
             for (int i=1;i<=cantidad;i++)
             {
@@ -39,16 +40,29 @@ namespace NotasExamen
                 {
                     NotaMin=notas;
                 }
+                aprobados=aprobados+CalcularAprobados(notas);
             }
             CalcularEstadisticas(cantidad,SumaNotas,ref Promedio, ref NotaMax, ref NotaMin);
             System.Console.WriteLine("======RESULTADOS DEL EXAMEN======");
             System.Console.WriteLine($"El promedio de las notas es {Promedio:F2}");
             System.Console.WriteLine($"La nota máxima es {NotaMax}");
             System.Console.WriteLine($"La nota mínima es {NotaMin}");
+            System.Console.WriteLine($"Cantidad de aprobados es {aprobados}");
         }
         static void CalcularEstadisticas(int c,double suma,ref double prom,ref double max, ref double min)
         {
             prom=suma/c;
+        }
+        static int CalcularAprobados(double NotaEvaluada)
+        {
+            if (NotaEvaluada>=12)
+            {
+                return 1;
+            }
+            else
+            {
+                return 0;
+            }
         }
     }
 }
