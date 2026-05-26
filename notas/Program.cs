@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Diagnostics;
 namespace NotasExamen
 {
     class Program
@@ -7,6 +8,11 @@ namespace NotasExamen
         {
             System.Console.WriteLine("Por favor ingrese la cantidad de notas");
             int cantidad = int.Parse(Console.ReadLine());
+
+            double SumaNotas=0;
+            double NotaMax=-1;
+            double NotaMin=21;
+            double Promedio=0;
 
             for (int i=1;i<=cantidad;i++)
             {
@@ -24,7 +30,25 @@ namespace NotasExamen
                 }
                 while (notas<0||notas>20);
                 System.Console.WriteLine("Nota verificada y registada correctamente");
+                SumaNotas=SumaNotas+notas;
+                if (notas>NotaMax)
+                {
+                    NotaMax=notas;
+                }
+                if (notas<NotaMin)
+                {
+                    NotaMin=notas;
+                }
             }
+            CalcularEstadisticas(cantidad,SumaNotas,ref Promedio, ref NotaMax, ref NotaMin);
+            System.Console.WriteLine("======RESULTADOS DEL EXAMEN======");
+            System.Console.WriteLine($"El promedio de las notas es {Promedio:F2}");
+            System.Console.WriteLine($"La nota máxima es {NotaMax}");
+            System.Console.WriteLine($"La nota mínima es {NotaMin}");
+        }
+        static void CalcularEstadisticas(int c,double suma,ref double prom,ref double max, ref double min)
+        {
+            prom=suma/c;
         }
     }
 }
