@@ -1,0 +1,15 @@
+D:\Proyectos\Examen T2\notas\bin\Debug\net10.0\notas.exe
+D:\Proyectos\Examen T2\notas\bin\Debug\net10.0\notas.deps.json
+D:\Proyectos\Examen T2\notas\bin\Debug\net10.0\notas.runtimeconfig.json
+D:\Proyectos\Examen T2\notas\bin\Debug\net10.0\notas.dll
+D:\Proyectos\Examen T2\notas\bin\Debug\net10.0\notas.pdb
+D:\Proyectos\Examen T2\notas\obj\Debug\net10.0\notas.GeneratedMSBuildEditorConfig.editorconfig
+D:\Proyectos\Examen T2\notas\obj\Debug\net10.0\notas.AssemblyInfoInputs.cache
+D:\Proyectos\Examen T2\notas\obj\Debug\net10.0\notas.AssemblyInfo.cs
+D:\Proyectos\Examen T2\notas\obj\Debug\net10.0\notas.csproj.CoreCompileInputs.cache
+D:\Proyectos\Examen T2\notas\obj\Debug\net10.0\notas.sourcelink.json
+D:\Proyectos\Examen T2\notas\obj\Debug\net10.0\notas.dll
+D:\Proyectos\Examen T2\notas\obj\Debug\net10.0\refint\notas.dll
+D:\Proyectos\Examen T2\notas\obj\Debug\net10.0\notas.pdb
+D:\Proyectos\Examen T2\notas\obj\Debug\net10.0\notas.genruntimeconfig.cache
+D:\Proyectos\Examen T2\notas\obj\Debug\net10.0\ref\notas.dll
