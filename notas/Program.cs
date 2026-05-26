@@ -43,11 +43,24 @@ namespace NotasExamen
                 aprobados=aprobados+CalcularAprobados(notas);
             }
             CalcularEstadisticas(cantidad,SumaNotas,ref Promedio, ref NotaMax, ref NotaMin);
-            System.Console.WriteLine("======RESULTADOS DEL EXAMEN======");
+
+            int desaprobados =cantidad-aprobados;
+            double PorcentajeAprobados=((double )aprobados/cantidad)*100;
+            double PorcentajeDesaprobados=((double)desaprobados/cantidad)*100;
+
+            System.Console.WriteLine("=============RESULTADOS DEL EXAMEN=============");
             System.Console.WriteLine($"El promedio de las notas es {Promedio:F2}");
             System.Console.WriteLine($"La nota máxima es {NotaMax}");
             System.Console.WriteLine($"La nota mínima es {NotaMin}");
-            System.Console.WriteLine($"Cantidad de aprobados es {aprobados}");
+            System.Console.WriteLine($"La cantidad de aprobados es {aprobados}");
+            System.Console.WriteLine($"La cantidad de desaprobados es {desaprobados}");
+            System.Console.WriteLine($"El porcentaje de aprobados es {PorcentajeAprobados:F2}%");
+            System.Console.WriteLine($"El porcentaje de desaprobados es {PorcentajeDesaprobados:F2}%");
+
+            if (PorcentajeDesaprobados>75)
+            {
+                System.Console.WriteLine("[ALERTA] El nivel de desaprobados supera el 75%");
+            }
         }
         static void CalcularEstadisticas(int c,double suma,ref double prom,ref double max, ref double min)
         {
